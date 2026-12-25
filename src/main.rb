@@ -16,7 +16,7 @@ Music::set_playback(false)
 system("clear")
 
 # Allow the player to load an existing game.
-if File.exists?("player.yaml")
+if File.exist?("player.yaml")
   print "Load the saved file?: "
   input = player_input
   if input.is_positive?
