@@ -17,8 +17,7 @@ system("clear")
 
 # Allow the player to load an existing game.
 if File.exist?("player.yaml")
-  print "Load the saved file?: "
-  input = player_input
+  input = player_input(prompt: "Load the saved file?: ")
   if input.is_positive?
     player = load_game("player.yaml")
   end
