@@ -18,6 +18,6 @@ end
 
 class Water < Tile
   def initialize
-    super(passable: false, graphic: '♒')
+    super(passable: false, graphic: 'w')
   end
 end
