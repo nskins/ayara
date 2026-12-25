@@ -1,3 +1,3 @@
 source 'https://rubygems.org'
 
-gem 'goby', '~> 0.2.0'
+gem 'goby', '~> 0.3.0'

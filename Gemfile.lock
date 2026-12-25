@@ -1,13 +1,26 @@
 GEM
   remote: https://rubygems.org/
   specs:
-    goby (0.2.0)
+    goby (0.3.0)
+      readline
+    io-console (0.9.6)
+    readline (0.0.4)
+      reline
+    reline (0.8.0)
+      io-console (~> 0.9)
 
 PLATFORMS
   ruby
+  x86_64-linux
 
 DEPENDENCIES
-  goby (~> 0.2.0)
+  goby (~> 0.3.0)
+
+CHECKSUMS
+  goby (0.3.0) sha256=f877f58f433f8dee47e4bfda5af568e690ce0d34a5b3ce7476fb54e996cc2704
+  io-console (0.9.6) sha256=1df4aee1622ab6666cd0a5ae5ad9ccc77bddd32d6c3a325fa452011ef1e4b9c1
+  readline (0.0.4) sha256=6138eef17be2b98298b672c3ea63bf9cb5158d401324f26e1e84f235879c1d6a
+  reline (0.8.0) sha256=20788797551cb692dfb7a6b7e2b7e4de8560f31ba96c13582b359c5851f59837
 
 BUNDLED WITH
-   2.1.4
+  4.0.20
